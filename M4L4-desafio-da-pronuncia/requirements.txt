@@ -1,0 +1,5 @@
+SpeechRecognition>=3.10  # reconhecimento de fala (Google)
+sounddevice>=0.5         # grava a voz do microfone
+numpy>=2.0               # áudio como array
+pillow>=10.0             # formas arredondadas da interface (versão com janela)
+wordfreq>=3.0            # importado pela versão com janela
